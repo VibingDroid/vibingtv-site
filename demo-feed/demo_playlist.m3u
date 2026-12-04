@@ -1,0 +1,13 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/VibingDroid/vibingtv-site/main/demo-feed/demo_epg.xml"
+#EXTINF:-1 tvg-id="open.bbb" tvg-name="Big Buck Bunny (CC)" group-title="Open Movies",Big Buck Bunny (CC 1080p)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-id="open.sintel" tvg-name="Sintel (CC)" group-title="Open Movies",Sintel (Blender Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-id="open.tos" tvg-name="Tears of Steel (CC)" group-title="Open Movies",Tears of Steel (Blender Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-id="open.elephants" tvg-name="Elephants Dream (CC)" group-title="Open Movies",Elephants Dream (Blender Open Movie)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+#EXTINF:-1 tvg-id="open.hls.mux" tvg-name="Test Stream HLS 1080p" group-title="Live Test Streams",HLS Demo Stream (Big Buck Bunny)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="open.hls.apple" tvg-name="Apple BipBop HLS" group-title="Live Test Streams",HLS Reference Stream (BipBop)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8

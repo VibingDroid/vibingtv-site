@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — VibingTV</title>
+  <style>
+    body { background: #000; color: #f4f4f6; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 48px 20px; line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    h1 { font-size: 2rem; margin-bottom: 4px; color: #fff; }
+    h2 { font-size: 1.25rem; margin-top: 28px; color: #06D6E8; }
+    .meta { color: #a5aab9; font-size: 0.95rem; margin-bottom: 24px; }
+    code { background: #1a1a22; padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
+    a { color: #06D6E8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Política de Privacidad — VibingTV</h1>
+    <p class="meta"><strong>Última actualización:</strong> Diciembre 2026 · <strong>Desarrollador:</strong> VibingDroid · <strong>Contacto:</strong> vibingdroid@gmail.com</p>
+
+    <h2>1. Principio general: sin servidores propios</h2>
+    <p>VibingTV es un reproductor multimedia local para Android y Android TV. <strong>No operamos servidores propios</strong> para recopilar, almacenar ni vender tus listas de reproducción, historial de visionado ni datos personales.</p>
+
+    <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+    <ul>
+      <li>Listas de reproducción (URLs M3U/XMLTV o credenciales Xtream introducidas por el usuario).</li>
+      <li>Categorías, favoritos, progreso de reproducción y preferencias (reproductor, User-Agent, Control Parental con PIN almacenado únicamente como hash SHA-256).</li>
+      <li>Todos estos datos permanecen en el almacenamiento privado de tu dispositivo y están excluidos del backup automático en claro de Android.</li>
+    </ul>
+
+    <h2>3. Sincronización opcional con Google Drive</h2>
+    <ul>
+      <li>Si activas voluntariamente la sincronización entre dispositivos, la app solicita el permiso no sensible <code>drive.file</code>, que únicamente permite acceder al archivo de configuración creado por la propia app en la carpeta <code>VibingStream</code> de <strong>tu propio Google Drive</strong>.</li>
+      <li>Las contraseñas de proveedores y claves API se cifran con <strong>AES-256-GCM</strong> antes de guardarse en tu Drive.</li>
+      <li>Puedes desconectar tu cuenta en cualquier momento desde <em>Ajustes &gt; Cuenta Google</em> y eliminar la carpeta <code>VibingStream</code> directamente desde Google Drive.</li>
+    </ul>
+
+    <h2>4. Metadatos opcionales (TMDB)</h2>
+    <p>Si decides configurar tu propia clave API de The Movie Database (TMDB), la app realiza consultas directas desde tu dispositivo a la API de TMDB para mostrar sinopsis, reparto y carátulas. Este producto utiliza la API de TMDB pero no está respaldado ni certificado por TMDB.</p>
+
+    <h2>5. Compras integradas (Google Play Billing)</h2>
+    <p>Las suscripciones y compras vitalicias de <strong>VibingTV Pro</strong> son procesadas íntegramente por Google Play. VibingTV nunca tiene acceso a tus datos bancarios ni de tarjeta.</p>
+
+    <h2>6. Publicidad y seguimiento</h2>
+    <p>VibingTV <strong>no contiene anuncios</strong> ni SDKs de rastreo publicitario de terceros.</p>
+
+    <h2>7. Aviso legal sobre contenido</h2>
+    <p>VibingTV no proporciona ni aloja ningún contenido audiovisual. El usuario es responsable exclusivo de las fuentes multimedia que configure.</p>
+  </div>
+</body>
+</html>
